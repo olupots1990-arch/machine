@@ -1,0 +1,7 @@
+{
+  "name": "Machine Repair AI Assistant",
+  "description": "A conversational AI assistant to guide you through machine repair and troubleshooting using real-time voice interaction with Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
